@@ -1,4 +1,4 @@
-# NewsPulse AI — Autonomous Multi-Agent News Intelligence Platform
+# NewsPulse AI — Autonomous Multi-Agent News Intelligence Platform 
 
 NewsPulse AI is an autonomous multi-agent news intelligence platform designed to discover, verify, rank, analyze, and summarize important news from multiple sources.
 
